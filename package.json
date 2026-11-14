@@ -1,0 +1,98 @@
+{
+  "name": "faceshift",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FaceShift — AI Virtual Camera Studio",
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "dev:electron": "concurrently -k \"cross-env BROWSER=none vite\" \"wait-on http://localhost:5173 && cross-env ELECTRON_RUN_AS_NODE= VITE_DEV_SERVER_URL=http://localhost:5173 electron .\"",
+    "build": "vite build",
+    "build:electron": "vite build && electron-builder",
+    "electron:build:mac": "vite build && electron-builder --mac",
+    "build:native": "cd native/addon && node-gyp rebuild",
+    "build:camera:mac": "cd native/macos && bash build.sh",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "dependencies": {
+    "@decartai/sdk": "^0.2.14",
+    "firebase": "^13.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.0",
+    "node-addon-api": "^8.3.0",
+    "node-gyp": "^10.3.0",
+    "oxlint": "^1.90.0",
+    "vite": "^8.3.6",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.decart.camera",
+    "productName": "FaceShift",
+    "afterSign": "build/afterSign.cjs",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "!native/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.video",
+      "icon": "build/icon.png",
+      "extraResources": [
+        {
+          "from": "native/addon/build/Release/frame_bridge.node",
+          "to": "native/frame_bridge.node"
+        }
+      ],
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "hardenedRuntime": true,
+      "notarize": false,
+      "entitlements": "build/entitlements.mac.inherit.plist",
+      "entitlementsInherit": "build/entitlements.mac.inherit.plist",
+      "extendInfo": {
+        "NSCameraUsageDescription": "FaceShift needs camera access for AI face shifting and virtual camera streaming.",
+        "NSMicrophoneUsageDescription": "FaceShift may use the microphone for audio processing.",
+        "NSSystemExtensionUsageDescription": "FaceShift installs a virtual camera extension so Zoom, Meet, Teams, and other apps can use the FaceShift video feed without OBS."
+      }
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.png",
+      "extraResources": [
+        {
+          "from": "native/windows/build/frame_bridge.node",
+          "to": "native/frame_bridge.node"
+        },
+        {
+          "from": "native/windows/build/FaceShiftVirtualCam.dll",
+          "to": "native/FaceShiftVirtualCam.dll"
+        }
+      ]
+    },
+    "nsis": {
+      "include": "build/installer.nsh",
+      "oneClick": true,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": false
+    }
+  }
+}

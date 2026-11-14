@@ -1,0 +1,65 @@
+name: DecartCam
+options:
+  bundleIdPrefix: com.decart.camera
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "13.0"
+    DEVELOPMENT_TEAM: "5D86ZQ65R4"
+
+targets:
+  DecartCamHost:
+    type: application
+    platform: macOS
+    sources:
+      - path: DecartCam/Host
+        excludes:
+          - "*.entitlements"
+          - "*.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.decart.camera
+        PRODUCT_NAME: DecartCamHost
+        INFOPLIST_FILE: DecartCam/Host/Info.plist
+        CODE_SIGN_ENTITLEMENTS: DecartCam/Host/DecartCamHost.entitlements
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "Developer ID Application"
+        DEVELOPMENT_TEAM: "5D86ZQ65R4"
+    dependencies:
+      - target: DecartCamExtension
+        embed: true
+        codeSign: true
+        copy:
+          destination: wrapper
+          subpath: Contents/Library/SystemExtensions
+
+  DecartCamExtension:
+    type: system-extension
+    platform: macOS
+    sources:
+      - path: DecartCam/Extension
+        excludes:
+          - "*.entitlements"
+          - "*.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.decart.camera.extension
+        PRODUCT_NAME: com.decart.camera.extension
+        INFOPLIST_FILE: DecartCam/Extension/Info.plist
+        CODE_SIGN_ENTITLEMENTS: DecartCam/Extension/DecartCamExtension.entitlements
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "Developer ID Application"
+        DEVELOPMENT_TEAM: "5D86ZQ65R4"
+        SYSTEM_EXTENSION_API_VERSION: "1"
+    frameworks:
+      - CoreMediaIO
+      - CoreMedia
+      - CoreVideo
+      - SystemExtensions

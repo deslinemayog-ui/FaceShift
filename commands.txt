@@ -1,0 +1,1 @@
+APPLE_ID="info@empiredigitals.org" APPLE_APP_SPECIFIC_PASSWORD="aqcx-fuqi-krun-hqud" APPLE_TEAM_ID="5D86ZQ65R4" npm run electron:build:mac

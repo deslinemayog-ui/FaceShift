@@ -1,0 +1,449 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4F9E5638B18463F8601E2F0D /* CameraStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = 094FA27C6BCCDD5A8C791E13 /* CameraStream.swift */; };
+		5057F9A37B64A29FDBD13610 /* SharedMemoryReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = E754F01F06E723F1A4039952 /* SharedMemoryReader.swift */; };
+		5C7240EC3A3E61E8100CDF5E /* CameraDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3918F6E59C0066CEAD0033D7 /* CameraDevice.swift */; };
+		5DA40603EAEFBEEC21711C95 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 559E97D84E0D6E62BA617FAD /* AppDelegate.swift */; };
+		8CFEF6AA0736D3BD863561C2 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29DEBF70FDB1070FAC3F11C7 /* main.swift */; };
+		AD5840207DABB54CFF30481F /* DecartCamExtension.systemextension in Embed Dependencies */ = {isa = PBXBuildFile; fileRef = BB576FEAA62FCE8E956AB093 /* DecartCamExtension.systemextension */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		E0663F1D17FEAB40E93B54E3 /* CameraProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFF646C5BF57F57E7920501B /* CameraProvider.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7909CBA66975C0E9ADF8C911 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2E3E6CDFF00719813AF94EE5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1BAD0612688418B539CDBD09;
+			remoteInfo = DecartCamExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		ED8ADF921A2A518E2A4D7874 /* Embed Dependencies */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/SystemExtensions;
+			dstSubfolderSpec = 1;
+			files = (
+				AD5840207DABB54CFF30481F /* DecartCamExtension.systemextension in Embed Dependencies */,
+			);
+			name = "Embed Dependencies";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		094FA27C6BCCDD5A8C791E13 /* CameraStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraStream.swift; sourceTree = "<group>"; };
+		29DEBF70FDB1070FAC3F11C7 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		3918F6E59C0066CEAD0033D7 /* CameraDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraDevice.swift; sourceTree = "<group>"; };
+		559E97D84E0D6E62BA617FAD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BB576FEAA62FCE8E956AB093 /* DecartCamExtension.systemextension */ = {isa = PBXFileReference; explicitFileType = "wrapper.system-extension"; includeInIndex = 0; path = DecartCamExtension.systemextension; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8FB5E3BE036DB6242A561D1 /* DecartCamHost.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DecartCamHost.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E754F01F06E723F1A4039952 /* SharedMemoryReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedMemoryReader.swift; sourceTree = "<group>"; };
+		EFF646C5BF57F57E7920501B /* CameraProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraProvider.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1DA2A4FF15DDC39BB7017709 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				3918F6E59C0066CEAD0033D7 /* CameraDevice.swift */,
+				EFF646C5BF57F57E7920501B /* CameraProvider.swift */,
+				094FA27C6BCCDD5A8C791E13 /* CameraStream.swift */,
+				29DEBF70FDB1070FAC3F11C7 /* main.swift */,
+				E754F01F06E723F1A4039952 /* SharedMemoryReader.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		2893AFCA11514479E6F82C82 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB576FEAA62FCE8E956AB093 /* DecartCamExtension.systemextension */,
+				D8FB5E3BE036DB6242A561D1 /* DecartCamHost.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8BFE1F6B97F4691D05CF3A05 /* Host */ = {
+			isa = PBXGroup;
+			children = (
+				559E97D84E0D6E62BA617FAD /* AppDelegate.swift */,
+			);
+			path = Host;
+			sourceTree = "<group>";
+		};
+		8DDDABFE7A56C28C92DF2E69 = {
+			isa = PBXGroup;
+			children = (
+				9E92B5EE1037575D0356F63E /* DecartCam */,
+				2893AFCA11514479E6F82C82 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9E92B5EE1037575D0356F63E /* DecartCam */ = {
+			isa = PBXGroup;
+			children = (
+				1DA2A4FF15DDC39BB7017709 /* Extension */,
+				8BFE1F6B97F4691D05CF3A05 /* Host */,
+			);
+			path = DecartCam;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1BAD0612688418B539CDBD09 /* DecartCamExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D7ADE21328C418DED6106808 /* Build configuration list for PBXNativeTarget "DecartCamExtension" */;
+			buildPhases = (
+				C335AB08E938BF27C183E76F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DecartCamExtension;
+			packageProductDependencies = (
+			);
+			productName = DecartCamExtension;
+			productReference = BB576FEAA62FCE8E956AB093 /* DecartCamExtension.systemextension */;
+			productType = "com.apple.product-type.system-extension";
+		};
+		FD595980C1495C43D85A2661 /* DecartCamHost */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53A49E506BC444FFE1E51B88 /* Build configuration list for PBXNativeTarget "DecartCamHost" */;
+			buildPhases = (
+				102C1CD256C1C3C5D329E26B /* Sources */,
+				ED8ADF921A2A518E2A4D7874 /* Embed Dependencies */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C4BCEE31418F56D2D78D0A36 /* PBXTargetDependency */,
+			);
+			name = DecartCamHost;
+			packageProductDependencies = (
+			);
+			productName = DecartCamHost;
+			productReference = D8FB5E3BE036DB6242A561D1 /* DecartCamHost.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2E3E6CDFF00719813AF94EE5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1BAD0612688418B539CDBD09 = {
+						DevelopmentTeam = 5D86ZQ65R4;
+						ProvisioningStyle = Manual;
+					};
+					FD595980C1495C43D85A2661 = {
+						DevelopmentTeam = 5D86ZQ65R4;
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 56D719575464B0A05813DA13 /* Build configuration list for PBXProject "DecartCam" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8DDDABFE7A56C28C92DF2E69;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2893AFCA11514479E6F82C82 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FD595980C1495C43D85A2661 /* DecartCamHost */,
+				1BAD0612688418B539CDBD09 /* DecartCamExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		102C1CD256C1C3C5D329E26B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DA40603EAEFBEEC21711C95 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C335AB08E938BF27C183E76F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C7240EC3A3E61E8100CDF5E /* CameraDevice.swift in Sources */,
+				E0663F1D17FEAB40E93B54E3 /* CameraProvider.swift in Sources */,
+				4F9E5638B18463F8601E2F0D /* CameraStream.swift in Sources */,
+				5057F9A37B64A29FDBD13610 /* SharedMemoryReader.swift in Sources */,
+				8CFEF6AA0736D3BD863561C2 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C4BCEE31418F56D2D78D0A36 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1BAD0612688418B539CDBD09 /* DecartCamExtension */;
+			targetProxy = 7909CBA66975C0E9ADF8C911 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B56342C92A0E60ACD97AA4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DecartCam/Host/DecartCamHost.entitlements;
+				CODE_SIGN_IDENTITY = "Developer ID Application";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 5D86ZQ65R4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = DecartCam/Host/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.decart.camera;
+				PRODUCT_NAME = DecartCamHost;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		10BC121C62F55F179EA07513 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 5D86ZQ65R4;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		24DBCF1E9E5CE4018D766FA0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DecartCam/Host/DecartCamHost.entitlements;
+				CODE_SIGN_IDENTITY = "Developer ID Application";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 5D86ZQ65R4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = DecartCam/Host/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.decart.camera;
+				PRODUCT_NAME = DecartCamHost;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		44EED85AB5C72D52A0AF5206 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 5D86ZQ65R4;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		51CE613C37A5854F9E758B95 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DecartCam/Extension/DecartCamExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Developer ID Application";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 5D86ZQ65R4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = DecartCam/Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.decart.camera.extension;
+				PRODUCT_NAME = com.decart.camera.extension;
+				SDKROOT = macosx;
+				SYSTEM_EXTENSION_API_VERSION = 1;
+			};
+			name = Debug;
+		};
+		C12732FAC82AE98467B91BD9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DecartCam/Extension/DecartCamExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Developer ID Application";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 5D86ZQ65R4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = DecartCam/Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.decart.camera.extension;
+				PRODUCT_NAME = com.decart.camera.extension;
+				SDKROOT = macosx;
+				SYSTEM_EXTENSION_API_VERSION = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		53A49E506BC444FFE1E51B88 /* Build configuration list for PBXNativeTarget "DecartCamHost" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24DBCF1E9E5CE4018D766FA0 /* Debug */,
+				0B56342C92A0E60ACD97AA4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		56D719575464B0A05813DA13 /* Build configuration list for PBXProject "DecartCam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44EED85AB5C72D52A0AF5206 /* Debug */,
+				10BC121C62F55F179EA07513 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D7ADE21328C418DED6106808 /* Build configuration list for PBXNativeTarget "DecartCamExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51CE613C37A5854F9E758B95 /* Debug */,
+				C12732FAC82AE98467B91BD9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2E3E6CDFF00719813AF94EE5 /* Project object */;
+}
