@@ -338,3 +338,4 @@ If `/health` returns `"cuda": false`:
 ## 📜 License
 MIT License. Created by Lameck Ndhlovu.
 # FaceShift
+# project-releases
